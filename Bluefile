@@ -1,0 +1,6 @@
+package("bidama-saishikou", "0.1.0")
+
+packages("bidamas")
+catalog("bidamas/CATALOG.md")
+coverage("gen/test-beside.b")
+
